@@ -7,6 +7,7 @@
 
 @theme {
     --color-brand: #444457;
+    /* --color-text-color: green; */
     --font-sans:
         "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
         "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",

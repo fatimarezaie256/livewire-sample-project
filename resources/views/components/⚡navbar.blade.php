@@ -7,7 +7,10 @@ new class extends Component
     public $myName = "Fatima";
     public $date;
     public $gretting = "";
-
+   
+    public function getValue($value){
+    $this->myName = $value;
+    }
     public function mount()
     {
         date_default_timezone_set('Asia/Kabul');
@@ -23,8 +26,8 @@ new class extends Component
     }
 };
 ?>
-
-<div class="w-full p-5 flex justify-between">
-    <h1 class="text-gray-300 text-3xl font-bold">Hi there,{{$myName}} {{$gretting}}</h1>
-    <input type="text" class="border py-1 focus:outline-0 border-white rounded-md text-gray-300">
+<!-- fee of course -->
+<div class="w-full p-5 flex justify-between max-w-6xl bg-gray-700 rounded-b-xl backdrop:blur-3xl">
+    <h1 class="text-green-400 text-3xl font-bold ">Hi there {{$myName}} {{$gretting}}</h1>
+    <input type="text" placeholder="Enter your name" wire:input="getValue($event.target.value)" class=" ring-2 py-1 focus:outline-0 border-white rounded-md text-gray-300">
 </div>
